@@ -46,36 +46,39 @@
 // ar.push("yo");
 
 
-const studentList = [
-    {name:"Kamal",age:20, isPresent:true},
-    {name:"Nimal",age:21, isPresent:true},
-    {name:"Dumal",age:16, isPresent:false},
-    {name:"Amal",age:22, isPresent:true},
-    {name:"Lakmal",age:10, isPresent:false},
-    {name:"Nuwamal",age:23, isPresent:true},
-    {name:"Rusmal",age:24, isPresent:true},
-]
+// const studentList = [
+//     {name:"Kamal",age:20, isPresent:true},
+//     {name:"Nimal",age:21, isPresent:true},
+//     {name:"Dumal",age:16, isPresent:false},
+//     {name:"Amal",age:22, isPresent:true},
+//     {name:"Lakmal",age:10, isPresent:false},
+//     {name:"Nuwamal",age:23, isPresent:true},
+//     {name:"Rusmal",age:24, isPresent:true},
+// ]
 
-console.log(
-    studentList.filter(
-        function(student){
-           return student.isPresent == false;
-        }
-    )
-)
+// console.log(
+//     studentList.filter(
+//         function(student){
+//            return student.isPresent == false;
+//         }
+//     )
+// )
 
-console.log(
-    studentList.filter(
-        function(student){
-            return student.isPresent == true;
-        }
-    )
-)
+// console.log(
+//     studentList.filter(
+//         function(student){
+//             return student.isPresent == true;
+//         }
+//     )
+// )
 
 
-console.log(
-    studentList.filter(student => student.age>=20)
-);
+// console.log(
+//     studentList.filter(student => student.age>=20)
+// );
 
-studentList.sort();
-console.log(studentList);
+// studentList.sort();
+// console.log(studentList);
+
+
+fetch("../studentList.json").then(res => res.json()).then(data => console.log(data));

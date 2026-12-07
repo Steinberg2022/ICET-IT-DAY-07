@@ -1,0 +1,27 @@
+[
+    {
+        "name":"Adheesh",
+        "age":17,
+        "grade":12
+    },
+    {
+        "name":"Binudi",
+        "age":17,
+        "grade":12
+    },
+    {
+        "name":"Menara",
+        "age":14,
+        "grade":10
+    },
+    {
+        "name":"Sayon",
+        "age":12,
+        "grade":8
+    },
+    {
+        "name":"Anudi",
+        "age":13,
+        "grade":9
+    }
+]
