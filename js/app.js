@@ -81,4 +81,10 @@
 // console.log(studentList);
 
 
-fetch("../studentList.json").then(res => res.json()).then(data => console.log(data));
+fetch("../studentList.json").then(res => res.json()).then(
+    function(arr){
+        arr.forEach(data => {
+            document.getElementById("table").innerHTML += `<tr><td>${data.name}</td><td>${data.age}</td><td>${data.grade}</td></tr>`
+         });
+    }
+);
